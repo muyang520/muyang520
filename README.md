@@ -24,6 +24,7 @@
 | 仓库 | 说明 |
 | :--- | :--- |
 | [muyangcoursedescription](https://github.com/muyang520/muyangcoursedescription) | **2026 安卓 & iOS 双端逆向 + AI/MCP 系统课大纲（免费试看 · 一次报名永久免费更新）** |
+| [awesome-mobile-re-mcp-skills](https://github.com/muyang520/awesome-mobile-re-mcp-skills) | **安卓 & iOS 逆向精选 MCP 避坑榜 + 沐阳原创实战 Agent Skills（MIT 开源）** |
 | [muyang-jailbreak-repo](https://github.com/muyang520/muyang-jailbreak-repo) | 沐阳逆向实验室 iOS 越狱源（支持 rootful / rootless / roothide） |
 | [IOS_code](https://github.com/muyang520/IOS_code) | iOS 逆向实战代码库 |
 | [Android-reverse](https://github.com/muyang520/Android-reverse) & [android_code](https://github.com/muyang520/android_code) | 安卓逆向与框架实战代码合集 |
